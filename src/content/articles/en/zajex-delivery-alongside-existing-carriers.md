@@ -1,12 +1,12 @@
 ---
-title: "How Riyadh stores can compete with large retailers using ZAJEX"
+title: "ZAJEX Bullet in Riyadh: Add fast delivery alongside your carriers"
 description: "Add ZAJEX Bullet for urgent Riyadh orders alongside your existing carriers. Learn how to route orders, set delivery promises and measure the results."
 lang: en
 category: "Shipping & ecommerce"
 author: "Warqah Editorial"
 published: 2026-12-01T00:00:00+03:00
-image: "/images/zajex-alongside-carriers.png"
-imageAlt: "Orange delivery van leaving an independent Riyadh shop"
+image: "/images/zajex-alongside-carriers-v2.png"
+imageAlt: "Orange parcel with two delivery routes outside an independent Riyadh shop"
 translation: "زاجيكس-للشحن-دون-تغيير-شركات-الشحن"
 ---
 A customer finds the right gift at an independent Riyadh store. Checkout says it arrives tomorrow, but the occasion is tonight. A larger retailer can win that order simply by offering an arrival time that works.

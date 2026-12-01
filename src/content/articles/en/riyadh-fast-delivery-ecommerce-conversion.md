@@ -34,6 +34,8 @@ Checkout exits after shipping options are shown can reveal a point of friction. 
 
 ## Offer a choice with ZAJEX
 
+If you already have carriers for routine shipments, see [how to add ZAJEX Bullet alongside your existing carriers](/en/articles/zajex-delivery-alongside-existing-carriers/) for routing rules by urgency and destination.
+
 ZAJEX advertises **Bullet within one to four hours for eligible Riyadh orders**, **Express within 24 hours in Riyadh**, and delivery outside Riyadh typically in one to four business days depending on destination and operating conditions. That gives merchants several delivery speeds and destinations through one provider, subject to available services. [ZAJEX service options](https://zajex.co/ar)
 
 Build the customer-facing estimate from preparation and transport. If packing takes an hour and the carrier window starts at handover, a four-hour transport window could add up to five hours from confirmation, plus any separate pickup wait. Verify the timing that applies to your account and test it on a live order.
