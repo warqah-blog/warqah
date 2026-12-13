@@ -5,8 +5,8 @@ lang: en
 category: "Shipping & ecommerce"
 author: "Warqah Editorial"
 published: 2026-12-13T00:00:00+03:00
-image: "/images/warqah-shipping-address-cover.png"
-imageAlt: "A blue map pin beside an orange parcel and a green check mark."
+image: "/images/warqah-shipping-address-cover-v2.png"
+imageAlt: "A blue location pin with a check mark above an orange parcel."
 translation: "تصحيح-عنوان-الشحن-قبل-التوصيل"
 ---
 A shopper pays for a gift, then says: “I used my home address. Can you send it to the office instead?” Before editing the order, ask one question: **is the parcel still with us?** If it is, you can correct the shipping details before handoff. If the carrier already has it, a change in your store dashboard is not proof the carrier accepted the new destination.
